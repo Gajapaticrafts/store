@@ -194,6 +194,7 @@ function openProduct(id, trigger) {
         ${customerDescription(item) ? `<p class="full-description">${escapeHtml(customerDescription(item))}</p>` : ""}
         <div class="dialog-price"><span class="price-label">Price</span><span class="price-value">${customerPrice(item)}</span></div>
         ${specificationMarkup(item)}
+        <div class="spec-row dialog-craft-note"><span>Craft note</span><strong>Natural grain and finish will vary. Keep away from moisture; clean with a plain soft cloth and small amount of coconut oil.</strong></div>
       </div>
     </div>
   `;

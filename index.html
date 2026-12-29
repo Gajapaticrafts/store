@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gajapati Crafts — Artisan Horn Collection</title>
-  <link rel="stylesheet" href="styles.css?v=20261217-premium-hero-final">
+  <link rel="icon" href="./gajapaticraftpink11x11k.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=20261229-published-footer">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#catalog" aria-label="Gajapati Crafts — go to the collection">
-      <img src="./gajapati-crafts-elephant-logo.png" alt="Gajapati Crafts — The Horn-Craft Store">
+      <img src="./gajapati-craft-logo-v2.png" alt="Gajapati Crafts — The Horn-Craft Store">
     </a>
     <a class="collection-link" href="#catalog">Collection <span aria-hidden="true">↓</span></a>
   </header>
@@ -47,9 +48,48 @@
   </main>
 
   <footer>
-    <a class="footer-brand" href="#catalog" aria-label="Gajapati Crafts — back to the collection">
-      <img src="./gajapati-crafts-elephant-logo.png" alt="Gajapati Crafts — The Horn-Craft Store">
-    </a>
+    <div class="footer-grid">
+      <div class="footer-brand-column">
+        <a class="footer-brand" href="#catalog" aria-label="Gajapati Crafts — back to the collection">
+          <img src="./gajapati-craft-logo-v2.png" alt="Gajapati Crafts — The Horn-Craft Store">
+        </a>
+        <p>Handcrafted horn art from Parlakhemundi, Gajapati District, Odisha.</p>
+      </div>
+
+      <nav class="footer-column" aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <a href="#catalog">Shop the collection</a>
+        <a href="#about-craft">Our craft</a>
+        <a href="#product-care">Product care</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section class="footer-column" id="contact" aria-labelledby="contactHeading">
+        <h2 id="contactHeading">Contact</h2>
+        <a href="tel:+919494198260">+91 9494198260</a>
+        <a href="https://wa.me/919494198260" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+        <a href="mailto:gajapatcrafts@gmail.com">gajapatcrafts@gmail.com</a>
+        <address>Kundanbagh, Begumpet,<br>Hyderabad, 500016</address>
+      </section>
+
+      <section class="footer-column" id="product-care" aria-labelledby="careHeading">
+        <h2 id="careHeading">Product care</h2>
+        <p>Keep natural horn pieces away from prolonged moisture and direct heat. Wipe gently with a plain soft cloth and occasionally apply a small amount of coconut oil for shine.</p>
+      </section>
+
+      <section class="footer-story" id="about-craft" aria-labelledby="storyHeading">
+        <h2 id="storyHeading">Preserving a rich tradition</h2>
+        <p>Gajapati Crafts is an initiative to preserve the dying art of traditional buffalo-horn handicrafts from Parlakhemundi, Gajapati District, Odisha, and make this rich craft tradition accessible to all. Each piece is meticulously hand-crafted by artisans.</p>
+        <p class="footer-disclaimer">Natural horn has unique grain, colour and texture. Images are representative: actual pieces may differ in look and feel and may retain a naturally raw or lightly polished finish.</p>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="copyrightYear"></span> Gajapati Crafts. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="mailto:gajapatcrafts@gmail.com?subject=Shipping%20and%20returns%20enquiry">Shipping &amp; returns</a>
+        <a href="mailto:gajapatcrafts@gmail.com?subject=Privacy%20enquiry">Privacy</a>
+      </div>
+    </div>
   </footer>
 
   <dialog class="product-dialog" id="productDialog" aria-labelledby="dialogTitle">
@@ -58,6 +98,9 @@
   </dialog>
 
   <script src="catalog-data.js?v=20261215-last-six-images"></script>
-  <script src="catalog.js?v=20261217-catalog-polish-2"></script>
+  <script src="catalog.js?v=20261229-published-footer"></script>
+  <script>
+    document.getElementById("copyrightYear").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
