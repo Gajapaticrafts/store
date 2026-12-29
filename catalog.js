@@ -105,6 +105,22 @@ function specificationMarkup(item) {
   return markup;
 }
 
+function enquiryMailtoUrl(item, formData) {
+  const subject = `Enquiry about ${item.name} (${item.id})`;
+  const body = [
+    `Product: ${item.name} (${item.id})`,
+    "",
+    `Name: ${formData.get("name")}`,
+    `Email: ${formData.get("email")}`,
+    `Phone: ${formData.get("phone") || "Not provided"}`,
+    "",
+    "Message:",
+    formData.get("message")
+  ].join("\n");
+  const recipients = "gajapatcrafts@gmail.com,gpcrafts16@gmail.com";
+  return `mailto:${recipients}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 function renderCards() {
   const items = filteredItems();
   const resultCount = document.querySelector("#resultCount");
@@ -177,7 +193,19 @@ function openProduct(id, trigger) {
         ${customerDescription(item) ? `<p class="full-description">${escapeHtml(customerDescription(item))}</p>` : ""}
         ${specificationMarkup(item)}
         <div class="spec-row dialog-craft-note"><span>Craft note</span><strong>Natural grain and finish will vary. Keep away from moisture; clean with a plain soft cloth and small amount of coconut oil.</strong></div>
-        <a class="enquiry-link" href="https://wa.me/919494198260?text=${encodeURIComponent(`Hello, I am interested in ${item.name} (${item.id}). Please share more details.`)}" target="_blank" rel="noopener noreferrer">Enquire about this piece <span aria-hidden="true">↗</span></a>
+        <form class="enquiry-form">
+          <h3>Enquire about this piece</h3>
+          <label for="enquiryName">Your name</label>
+          <input id="enquiryName" name="name" type="text" autocomplete="name" required>
+          <label for="enquiryEmail">Email address</label>
+          <input id="enquiryEmail" name="email" type="email" autocomplete="email" required>
+          <label for="enquiryPhone">Phone number <span>(optional)</span></label>
+          <input id="enquiryPhone" name="phone" type="tel" autocomplete="tel">
+          <label for="enquiryMessage">Your message</label>
+          <textarea id="enquiryMessage" name="message" rows="3" required></textarea>
+          <button class="enquiry-submit" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
+          <p class="enquiry-note">This will open your email app with your enquiry addressed to our team.</p>
+        </form>
       </div>
     </div>
   `;
@@ -191,6 +219,10 @@ function openProduct(id, trigger) {
       thumb.setAttribute("aria-pressed", "true");
       dialogContent.querySelector(".dialog-main-image").src = thumb.dataset.dialogImage;
     });
+  });
+  dialogContent.querySelector(".enquiry-form").addEventListener("submit", event => {
+    event.preventDefault();
+    window.location.href = enquiryMailtoUrl(item, new FormData(event.currentTarget));
   });
   dialog.showModal();
   document.querySelector(".dialog-close").focus({ preventScroll: true });
