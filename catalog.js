@@ -38,13 +38,6 @@ function escapeHtml(value) {
   }[char]));
 }
 
-function formatPrice(value) {
-  const price = String(value ?? "").trim();
-  return /^\d+(?:\.\d{1,2})?$/.test(price)
-    ? `₹ ${escapeHtml(price)}`
-    : escapeHtml(price || "Price on request");
-}
-
 function customerDescription(item) {
   const description = String(item.description || "")
     .replace(/\s*Provisional draft:.*$/i, "")
@@ -52,12 +45,6 @@ function customerDescription(item) {
   return /^(?:Product details and pricing are being verified\.?)$/i.test(description)
     ? ""
     : description;
-}
-
-function customerPrice(item) {
-  return /Provisional draft:/i.test(String(item.description || ""))
-    ? "Price on request"
-    : formatPrice(item.price);
 }
 
 function renderFilters() {
@@ -153,11 +140,7 @@ function renderCards() {
         <h3>${escapeHtml(item.name)}</h3>
         ${customerDescription(item) ? `<p class="product-description">${escapeHtml(customerDescription(item))}</p>` : ""}
         <div class="product-footer">
-          <div class="price">
-            <span class="price-label">Price</span>
-            <span class="price-value">${customerPrice(item)}</span>
-          </div>
-          <button class="details-button" type="button" data-open="${escapeHtml(item.id)}" aria-label="View details for ${escapeHtml(item.name)}">View details</button>
+          <button class="details-button" type="button" data-open="${escapeHtml(item.id)}" aria-label="Discover ${escapeHtml(item.name)}">Discover piece <span aria-hidden="true">↗</span></button>
         </div>
       </div>
     </article>
@@ -192,9 +175,9 @@ function openProduct(id, trigger) {
         <p class="eyebrow">${escapeHtml(item.category)} · ${escapeHtml(item.id)}</p>
         <h2 id="dialogTitle">${escapeHtml(item.name)}</h2>
         ${customerDescription(item) ? `<p class="full-description">${escapeHtml(customerDescription(item))}</p>` : ""}
-        <div class="dialog-price"><span class="price-label">Price</span><span class="price-value">${customerPrice(item)}</span></div>
         ${specificationMarkup(item)}
         <div class="spec-row dialog-craft-note"><span>Craft note</span><strong>Natural grain and finish will vary. Keep away from moisture; clean with a plain soft cloth and small amount of coconut oil.</strong></div>
+        <a class="enquiry-link" href="https://wa.me/919494198260?text=${encodeURIComponent(`Hello, I am interested in ${item.name} (${item.id}). Please share more details.`)}" target="_blank" rel="noopener noreferrer">Enquire about this piece <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   `;
