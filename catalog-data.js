@@ -790,5 +790,95 @@ const catalogItems = [
       "weightUnit": "",
       "dimensionUnit": ""
     }
+  },
+  {
+    "id": "BIRDSD01",
+    "name": "Bird on Stand — Fan Tail",
+    "category": "Bird Sculptures",
+    "description": "A sculptural bird with a fan-shaped tail, raised on a slender stand and finished with a natural wood-tone base.",
+    "price": "Price on request",
+    "images": [
+      "bird-on-stand-new.jpg"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "BIRPRT01",
+    "name": "Parrots on a Tree",
+    "category": "Bird Sculptures",
+    "description": "Two finely shaped birds share a sculptural tree branch in this expressive tabletop piece.",
+    "price": "Price on request",
+    "images": [
+      "parrots-on-tree-new.jpg"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "BIRTRM01",
+    "name": "Birds on a Tree",
+    "category": "Bird Sculptures",
+    "description": "A gathering of hand-shaped birds arranged among curved branches in a striking tabletop sculpture.",
+    "price": "Price on request",
+    "images": [
+      "birds-on-tree-new.jpg"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "CRAFTW01",
+    "name": "Woman Idol",
+    "category": "Craft Collections",
+    "description": "A graceful abstract woman figure, carved with flowing lines and presented on a substantial display base.",
+    "price": "Price on request",
+    "images": [
+      "woman-idol-new.jpg"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "CRAFTD01",
+    "name": "Dancer with Decorative Base",
+    "category": "Craft Collections",
+    "description": "A dynamic dancer figure paired with an ornate horn-inspired form and a patterned base.",
+    "price": "Price on request",
+    "images": [
+      "dancer-sculpture-new.jpg"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
   }
 ];
