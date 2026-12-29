@@ -798,7 +798,7 @@ const catalogItems = [
     "description": "A sculptural bird with a fan-shaped tail, raised on a slender stand and finished with a natural wood-tone base.",
     "price": "Price on request",
     "images": [
-      "bird-on-stand-new.jpg"
+      "bird-on-stand-new-studio.webp"
     ],
     "specifications": {
       "packageWeight": "",
@@ -816,7 +816,7 @@ const catalogItems = [
     "description": "Two finely shaped birds share a sculptural tree branch in this expressive tabletop piece.",
     "price": "Price on request",
     "images": [
-      "parrots-on-tree-new.jpg"
+      "parrots-on-tree-new-studio.webp"
     ],
     "specifications": {
       "packageWeight": "",
@@ -834,7 +834,7 @@ const catalogItems = [
     "description": "A gathering of hand-shaped birds arranged among curved branches in a striking tabletop sculpture.",
     "price": "Price on request",
     "images": [
-      "birds-on-tree-new.jpg"
+      "birds-on-tree-new-studio.webp"
     ],
     "specifications": {
       "packageWeight": "",
@@ -852,7 +852,7 @@ const catalogItems = [
     "description": "A graceful abstract woman figure, carved with flowing lines and presented on a substantial display base.",
     "price": "Price on request",
     "images": [
-      "woman-idol-new.jpg"
+      "woman-idol-new-studio.webp"
     ],
     "specifications": {
       "packageWeight": "",
@@ -870,7 +870,43 @@ const catalogItems = [
     "description": "A dynamic dancer figure paired with an ornate horn-inspired form and a patterned base.",
     "price": "Price on request",
     "images": [
-      "dancer-sculpture-new.jpg"
+      "dancer-sculpture-new-studio.webp"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "ANPRW02",
+    "name": "Prawn with Long Antennae",
+    "category": "Animal Sculptures",
+    "description": "A distinctive horn prawn sculpture with long sweeping antennae and finely shaped legs.",
+    "price": "Price on request",
+    "images": [
+      "horn-prawn-new-studio.webp"
+    ],
+    "specifications": {
+      "packageWeight": "",
+      "packageWidth": "",
+      "packageHeight": "",
+      "packageLength": "",
+      "weightUnit": "",
+      "dimensionUnit": ""
+    }
+  },
+  {
+    "id": "BIRCVS01",
+    "name": "Birds on a Curved Stand",
+    "category": "Bird Sculptures",
+    "description": "A pair of sculpted birds arranged on an elegant curved stand, bringing movement to this display piece.",
+    "price": "Price on request",
+    "images": [
+      "birds-curved-stand-new-studio.webp"
     ],
     "specifications": {
       "packageWeight": "",
